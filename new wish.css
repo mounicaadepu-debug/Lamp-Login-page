@@ -1,0 +1,18 @@
+
+.lamp{
+    display: none;
+    height: 40vmin;
+overflow: visible !important;
+}
+.cord{
+      stroke: var(--cord);
+}
+.cord--rig{
+    display: none;
+}
+.lamp_tongue{
+    fill: var(--tongue);
+}
+
+
+

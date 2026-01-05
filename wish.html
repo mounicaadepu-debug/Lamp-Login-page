@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy New Year 2026</title>
+  <style>
+    body {
+      text-align: center;
+     background-image: url("C:\Users\user\Mounika");
+     background-size: cover;
+     background-repeat: no-repeat;
+     background-position: center;
+      font-family: Arial, sans-serif;
+      margin-top: 100px;
+    }
+
+    h1 {
+      color: #2c3e50;
+      font-size: 40px;
+    }
+
+    #wish {
+      font-size: 28px;
+      color: rgba(94, 20, 6, 0.637);
+      font-family: Georgia, serif;
+      margin-top: 30px;
+      display: none;
+      animation: glow 1.5s infinite;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 10px 25px;
+      background-color: #ff5722;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #e64a19;
+    }
+
+    @keyframes glow {
+      0% { opacity: 1; }
+      50% { opacity: 0.5; }
+      100% { opacity: 1; }
+ }
+  </style>
+</head>
+<body>
+
+  <h1> Welcome 2026 </h1>
+
+  <button onclick="showWish()">Click for New Year Wish</button>
+
+  <div id="wish">
+     Happy New Year 2026 <br>
+    May the New Year fill your home with joy, your heart with <br>
+    love, and your life with laughter, & may god <br>
+    bless you today and every day.
+  </div>
+
+  <script>
+    function showWish() {
+      document.getElementById("wish").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
